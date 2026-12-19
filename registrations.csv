@@ -1,0 +1,11 @@
+﻿row,name,email,event,status,reason
+2,Neha Kaur,neha@example.org,Python Basics,Ready,
+3,Arun Mehta,arun@example.org,Excel Lab,Ready,
+4,Neha Kaur,neha@example.org,Python Basics,Review,Repeat registration
+5,Arun Mehta,arun@example.org,Python Basics,Ready,
+6,Sam Kapoor,sam.example.org,Excel Lab,Review,Invalid email format
+7,Riya Verma,riya@example.org,Excel Lab,Ready,
+8,,jas@example.org,Python Basics,Review,Missing name
+9,Maya Sen,maya@example.org,Excel Lab,Ready,
+10,Nikhil Rai,,Python Basics,Review,Missing email
+11,Sahil Kumar,sahil@example.org,Python Basics,Ready,
